@@ -45,13 +45,13 @@
       <p class="text-xs text-gray-300">ናይ ሎሚ ዙርያ መሸጣ ብወግዒ ደው ኢሉ ኣሎ። ዕጻ ኣብ TikTok Live እናተኻየደ ስለ ዝኾነ ተኸታተሉ!</p>
     </div>
 
-    <!-- Official Notice Card -->
+    <!-- Official Notice Card (ተስተኻኺሉ፦ ቴሌብር ጠጠው ኢሉ፡ ባንክታት ጥራይ) -->
     <div class="bg-gradient-to-r from-yellow-900/40 to-gray-800 border border-yellow-600/40 rounded-xl p-4 mb-5 text-sm text-yellow-200 shadow">
       <p class="font-bold flex items-center mb-1 text-yellow-400">
         ⚠️ ወግዓዊ መተሓሳሰቢ፦
       </p>
       <p class="text-xs text-gray-200 leading-relaxed">
-        እዚ መድረኽ ሊሊ and ኣሌክስ ኦንላይን ዕጻ እዩ። <strong class="text-yellow-300">ተቐባሊ ሕሳብና ብናይ ንግዲ ባንክ (CBE) ጥራይ እዩ ዝቕበል!</strong> ካብ CBE ይኹን ካብ Telebirr (ወደ ባንክ) ናብዚ CBE ኣካውንትና ዝተኸፈለ ደረሰኝ ይቕበል እዩ። ተቐባሊ ባንኪ <strong class="text-white">ንግዲ ባንክ (CBE)</strong>፡ ሽም ሕሳብ <strong class="text-yellow-400">Alexander Hadush Birhane</strong> ምዃኑ ጥራይ ቅድሚ ምኽፋልኩም ኣረጋግጹ።
+        እዚ መድረኽ ሊሊ and ኣሌክስ ኦንላይን ዕጻ እዩ። <strong class="text-yellow-300">ቴሌብር (Telebirr) ፈጺሙ ኣይቕበልን እዩ!</strong> ክፍሊትኩም ብናይ ንግዲ ባንክ (CBE)፡ ባንክ ኣቢሲንያ (Abyssinia)፡ ኣዋሽ፡ ዳሽን ወዘተ ዝኣመሰሉ <strong class="text-white">ባንክታት</strong> ጥራይ ክኸውን ኣለዎ። እቲ ዝስቀል ስክሪንሾት <strong>QR Code ዘለዎን፡ ተቐባሊ (Alexander Hadush Birhane - 1000299250567) ብግሉጽ ዝርእየሉ ናይ ባንኪ ደረሰኝ</strong> ጥራይ ክኸውን ኣለዎ።
       </p>
     </div>
 
@@ -115,29 +115,12 @@
           </div>
         </div>
 
-        <!-- 📌 ጥቡቕ ናይ 2 ስእልታት መምርሒ (Multi-Image Guidelines) -->
-        <div class="bg-gray-950 border border-yellow-500/40 rounded-xl p-3 space-y-2 text-xs">
-          <p class="font-bold text-yellow-400 flex items-center">
-            📌 ደረሰኝ ቅድሚ ምስቓልኩም (2 ስእልታት)፦
-          </p>
-          <div class="space-y-1.5 text-[11px] text-gray-300 leading-relaxed">
-            <p>
-              🏦 <strong class="text-white">1. ብ-CBE Mobile Banking እንተኸፊልኩም፦</strong><br>
-              ናይታ ናይ ክፍሊት ስክሪንሾት ጥራይ ስቐሉ።
-            </p>
-            <p class="border-t border-gray-800 pt-1.5">
-              📱 <strong class="text-yellow-300">2. ብ-Telebirr (ወደ ባንክ) እንተኸፊልኩም፦</strong><br>
-              ⚠️ <strong class="text-green-400">ኣዝዩ ኣገዳሲ፦</strong> <strong>ክልቲኦም ስክሪንሾታት (ናይታ ናይ ቴሌብር ክፍሊት ስክሪንሾት + ናይታ ካብ 127 ዝመጸት ናይ SMS መረጋገጺ ስክሪንሾት)</strong> ብሓንሳብ መሪጽኩም ስቐሉ!
-            </p>
-          </div>
-        </div>
-
-        <!-- 📸 ናይ 2 ስእልታት መእተዊ (multiple) -->
+        <!-- 📸 ናይ ባንኪ ደረሰኝ ስክሪንሾት መእተዊ (Single File) -->
         <div>
           <label class="block text-xs text-yellow-400 font-semibold mb-1">
-            📸 ናይ ደረሰኝ ስክሪንሾት ስቐሉ (ባንክ 1 ስእሊ / ቴሌብር 2 ስእልታት) *
+            📸 ናይ ባንኪ ደረሰኝ ስክሪንሾት ስቐሉ (QR Code ዘለዎ) *
           </label>
-          <input type="file" id="receiptImage" accept="image/*" multiple required onchange="handleFileSelect(event)"
+          <input type="file" id="receiptImage" accept="image/*" required onchange="handleFileSelect(event)"
             class="w-full bg-gray-900 border border-yellow-500/60 rounded-lg p-2 text-xs text-gray-300 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-yellow-500 file:text-black hover:file:bg-yellow-600 cursor-pointer">
           
           <div id="fileSelectedBox" class="hidden items-center justify-between bg-gray-950 border border-yellow-500/40 p-2.5 rounded-lg mt-2">
@@ -151,7 +134,7 @@
           </div>
 
           <p id="scanStatus" class="text-[11px] text-gray-400 mt-1">
-            * ብ-Telebirr ክትከፍሉ ከለኹም ክልቲኦም ስክሪንሾታት (ክፍሊት + SMS) ብሓንሳብ መሪጽኩም ስቐሉ።
+            * QR Code ዘለዎ ናይ ባንኪ ደረሰኝ ስክሪንሾት (CBE, Abyssinia, Awash ወዘተ) ስቐሉ።
           </p>
         </div>
 
@@ -282,12 +265,12 @@
               <span>🛑 ዕጻ ደው ኣብል (OFF)</span>
             </button>
           </div>
-          <p class="text-[10px] text-gray-500">* "ሓዲሽ ዙርያ ጀምር" ምስ ጠወቕካዮ፡ ቀጻሊ ዙርያ ካብ ሳንዱቕ #1 ጀሚሩ ብጽሩይ ይዳሎ!</p>
+          <p class="text-[10px] text-gray-500">* "ደው ኣብል" ምስ ጠወቕካዮ፡ ዓደግቲ ተወሳኺ ትኬት ከይገዝኡ እቲ ዌብሳይት ይዕጾ!</p>
         </div>
 
         <hr class="border-gray-700">
 
-        <!-- 🖨️ ናይ ቢንጎ ጣውላ ሰነድ መውጽኢ (Print Sheet) -->
+        <!-- 🖨️ ናይ ቢንጎ ጣውላ ሰነድ ምሕታም (Print Sheet) -->
         <div>
           <label class="block text-xs text-gray-400 mb-1">ናይ TikTok Live ቢንጎ ሰነድ፦</label>
           <button type="button" onclick="printBingoRoster()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2.5 rounded-lg text-xs transition flex items-center justify-center space-x-1 shadow">
@@ -458,8 +441,8 @@
       const nameText = document.getElementById("selectedFileName");
 
       if (fileInput.files && fileInput.files.length > 0) {
-        const count = fileInput.files.length;
-        nameText.innerText = count === 1 ? fileInput.files[0].name : count + " ስእልታት ተመሪጾም ኣለዉ";
+        const file = fileInput.files[0];
+        nameText.innerText = file.name;
         box.classList.remove("hidden");
         box.classList.add("flex");
       } else {
@@ -480,7 +463,7 @@
     }
   </script>
 
-  <!-- 2. ናይ Lili and Alex Supabase + Multi-Image OCR Engine -->
+  <!-- 2. ናይ Lili and Alex Supabase + Single-File All-Bank OCR Engine -->
   <script>
     let OFFICIAL_TICKET_PRICE = parseFloat(localStorage.getItem("lili_alex_ticket_price")) || 1000;
     
@@ -524,7 +507,7 @@
           });
         }
       } catch(e) {
-        console.log("Settings fetch error:", e);
+        console.log("Price fetch error:", e);
       }
     }
 
@@ -606,7 +589,7 @@
       }
 
       const cleanLines = extractedText.split('\n').filter(line => !/VAT\s*Reg/i.test(line)).join('\n');
-      const dateMatches = cleanLines.match(/\b(\d{1,4})[\/\-\.](\d{1,2})[\/\-\.](\d{1,4})\b/g) || [];
+      const dateMatches = cleanLines.match(/\b(\d{1,4})[\/\-\.](\d{1,2})[\/\-\.](202\d|\d{2})\b/g) || [];
       
       for (let dateStr of dateMatches) {
         const parts = dateStr.split(/[\/\-\.]/).map(p => parseInt(p, 10));
@@ -653,22 +636,20 @@
         return;
       }
 
-      const files = Array.from(fileInput.files);
+      const file = fileInput.files[0];
       btn.disabled = true;
 
       statusText.innerText = "🔒 1/5: ናይ ስእሊ ፍሉይ ዲጂታል ኣሰር ይምርመር ኣሎ...";
       statusText.className = "text-[11px] text-yellow-400 mt-1 font-semibold";
       
-      let combinedHash = "";
-      for (let f of files) {
-        try {
-          const h = await computeFileHash(f);
-          combinedHash += h.slice(0, 16);
-        } catch(e){}
+      let imageHash = "";
+      try {
+        imageHash = await computeFileHash(file);
+      } catch(hashErr) {
+        console.log("Hash calculation error:", hashErr);
       }
 
-      // Check Exif for the first file
-      const isPhotoshop = await checkExifTamper(files[0]);
+      const isPhotoshop = await checkExifTamper(file);
       if (isPhotoshop) {
         alert("❌ ጌጋ! እዚ ስእሊ ብ-Photoshop ወይ ብናይ ኤዲቲንግ ኣፕሊኬሽን ዝተተንከፈ እዩ! ንጹር ናይ ባንኪ ስክሪንሾት ስቐሉ።");
         btn.disabled = false;
@@ -677,21 +658,19 @@
         return;
       }
 
-      statusText.innerText = "⚡ 2/5: ናይ ባንኪ ደረሰኝን SMSን ብ-AI ይንበብ ኣሎ...";
+      statusText.innerText = "⚡ 2/5: ናይ ባንኪ ደረሰኝ ብ-AI ይንበብ ኣሎ...";
       
-      let allExtractedText = "";
+      let extractedText = "";
       try {
         const worker = await Tesseract.createWorker('eng');
-        for (let f of files) {
-          const ret = await worker.recognize(f);
-          allExtractedText += (ret.data.text || "") + "\n";
-        }
+        const ret = await worker.recognize(file);
+        extractedText = ret.data.text || "";
         await worker.terminate();
       } catch(ocrErr) {
         console.log("OCR Error:", ocrErr);
       }
 
-      const { txId, isCorrectReceiver } = parseAnyBankReceipt(allExtractedText);
+      const { txId, isCorrectReceiver } = parseAnyBankReceipt(extractedText);
       
       if (!txId) {
         alert("❌ ይቕሬታ! ኣብዚ ስእሊ ናይ ባንኪ ደረሰኝ ቁጽሪ (Transaction No.) ኣይተረኽበን። በጃኹም ጽሩይ ስክሪንሾት ስቐሉ።");
@@ -702,15 +681,15 @@
       }
 
       if (!isCorrectReceiver) {
-        alert("❌ ጌጋ! እዚ ደረሰኝ ናብ Alexander Hadush (1000299250567) ዝተኸፈለ ኣይኮነን!\n\n📌 ብ-Telebirr እንተኸፊልኩም፦ ክልቲኦም ስክሪንሾታት (ክፍሊት + SMS) ብሓንሳብ መሪጽኩም ስቐሉ!");
+        alert("❌ ጌጋ! እዚ ደረሰኝ ናብ Alexander Hadush (1000299250567) ዝተኸፈለ ኣይኮነን! ናብ ትኽክለኛ ኣካውንት ዝተኸፈለ ደረሰኝ ስቐሉ።");
         btn.disabled = false;
         statusText.innerText = "* ናይ ጌጋ ተቐባሊ ደረሰኝ ተነጺጉ።";
-        statusText.className = "text-[11px] text-red-400 mt-1";
+        statusText.className = "text-[11px] text-gray-400 mt-1";
         return;
       }
 
       statusText.innerText = "📅 3/5: ናይ ደረሰኝ ዕለት ይምርመር ኣሎ...";
-      const dateCheck = validateSameDayReceipt(allExtractedText, txId);
+      const dateCheck = validateSameDayReceipt(extractedText, txId);
       if (!dateCheck.valid) {
         alert("❌ ይቕሬታ! " + dateCheck.reason + "\nንናይ ሎሚ ዕጻ ናይ ሎሚ ዝተኸፈለ ደረሰኝ ጥራይ እዩ ዝፍቀድ!");
         btn.disabled = false;
@@ -721,13 +700,13 @@
 
       statusText.innerText = "💰 4/5: ዝተኸፈለ ገንዘብ መጠን ይምርመር ኣሎ...";
       const ticketPrice = OFFICIAL_TICKET_PRICE;
-      const detectedAmount = parseReceiptAmount(allExtractedText);
+      const detectedAmount = parseReceiptAmount(extractedText);
 
       if (detectedAmount !== null && detectedAmount < ticketPrice) {
         alert("❌ ጌጋ! ዝጎደለ ክፍሊት!\n\nኣብዚ ደረሰኝ ዝተኸፈለ መጠን፦ " + detectedAmount + " ETB እዩ።\nናይዚ ዕጻ ወግዓዊ ዋጋ ትኬት፦ " + ticketPrice + " ETB እዩ።\n\nዝጎደለ ክፍሊት ፈጺሙ ተቐባልነት የብሉን!");
         btn.disabled = false;
         statusText.innerText = "* ዝጎደለ ክፍሊት ተነጺጉ (" + detectedAmount + " ETB < " + ticketPrice + " ETB)።";
-        statusText.className = "text-[11px] text-red-400 mt-1";
+        statusText.className = "text-[11px] text-gray-400 mt-1";
         return;
       }
 
@@ -745,7 +724,7 @@
         p_ticket_price: ticketPrice,
         p_developer_fee: developerFee,
         p_organizer_share: organizerShare,
-        p_image_hash: combinedHash
+        p_image_hash: imageHash
       });
 
       if (error || !data.success) {
