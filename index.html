@@ -115,7 +115,24 @@
           </div>
         </div>
 
-        <!-- 📸 ናይ ባንኪ ደረሰኝ ስክሪንሾት መእተዊ -->
+        <!-- 📌 ጥቡቕ ናይ 2 ስእልታት መምርሒ (Multi-Image Guidelines) -->
+        <div class="bg-gray-950 border border-yellow-500/40 rounded-xl p-3 space-y-2 text-xs">
+          <p class="font-bold text-yellow-400 flex items-center">
+            📌 ደረሰኝ ቅድሚ ምስቓልኩም (2 ስእልታት)፦
+          </p>
+          <div class="space-y-1.5 text-[11px] text-gray-300 leading-relaxed">
+            <p>
+              🏦 <strong class="text-white">1. ብ-CBE Mobile Banking እንተኸፊልኩም፦</strong><br>
+              ናይታ ናይ ክፍሊት ስክሪንሾት ጥራይ ስቐሉ።
+            </p>
+            <p class="border-t border-gray-800 pt-1.5">
+              📱 <strong class="text-yellow-300">2. ብ-Telebirr (ወደ ባንክ) እንተኸፊልኩም፦</strong><br>
+              ⚠️ <strong class="text-green-400">ኣዝዩ ኣገዳሲ፦</strong> <strong>ክልቲኦም ስክሪንሾታት (ናይታ ናይ ቴሌብር ክፍሊት ስክሪንሾት + ናይታ ካብ 127 ዝመጸት ናይ SMS መረጋገጺ ስክሪንሾት)</strong> ብሓንሳብ መሪጽኩም ስቐሉ!
+            </p>
+          </div>
+        </div>
+
+        <!-- 📸 ናይ 2 ስእልታት መእተዊ (multiple) -->
         <div>
           <label class="block text-xs text-yellow-400 font-semibold mb-1">
             📸 ናይ ደረሰኝ ስክሪንሾት ስቐሉ (ባንክ 1 ስእሊ / ቴሌብር 2 ስእልታት) *
@@ -134,7 +151,7 @@
           </div>
 
           <p id="scanStatus" class="text-[11px] text-gray-400 mt-1">
-            * ብ-CBE/ኣቢሲንያ 1 ስእሊ፤ ብ-ቴሌብር ክኸውን ከሎ ግን 2 ስእልታት (ክፍሊት + SMS) ብሓንሳብ መሪጽኩም ስቐሉ።
+            * ብ-Telebirr ክትከፍሉ ከለኹም ክልቲኦም ስክሪንሾታት (ክፍሊት + SMS) ብሓንሳብ መሪጽኩም ስቐሉ።
           </p>
         </div>
 
@@ -544,7 +561,6 @@
       return null;
     }
 
-    // ⚡ ናይ Alexander Hadush Birhane (1000299250567) ተቐባሊ መርማሪ
     function parseAnyBankReceipt(text) {
       let txId = null;
 
@@ -651,7 +667,8 @@
         } catch(e){}
       }
 
-      const isPhotoshop = await checkExifTamper(file);
+      // Check Exif for the first file
+      const isPhotoshop = await checkExifTamper(files[0]);
       if (isPhotoshop) {
         alert("❌ ጌጋ! እዚ ስእሊ ብ-Photoshop ወይ ብናይ ኤዲቲንግ ኣፕሊኬሽን ዝተተንከፈ እዩ! ንጹር ናይ ባንኪ ስክሪንሾት ስቐሉ።");
         btn.disabled = false;
@@ -710,7 +727,7 @@
         alert("❌ ጌጋ! ዝጎደለ ክፍሊት!\n\nኣብዚ ደረሰኝ ዝተኸፈለ መጠን፦ " + detectedAmount + " ETB እዩ።\nናይዚ ዕጻ ወግዓዊ ዋጋ ትኬት፦ " + ticketPrice + " ETB እዩ።\n\nዝጎደለ ክፍሊት ፈጺሙ ተቐባልነት የብሉን!");
         btn.disabled = false;
         statusText.innerText = "* ዝጎደለ ክፍሊት ተነጺጉ (" + detectedAmount + " ETB < " + ticketPrice + " ETB)።";
-        statusText.className = "text-[11px] text-gray-400 mt-1";
+        statusText.className = "text-[11px] text-red-400 mt-1";
         return;
       }
 
